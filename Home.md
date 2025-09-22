@@ -1,3 +1,3 @@
 ## Run
 
-* [Run with Gradle](execution)
+* [Execute with cURL](execution)
