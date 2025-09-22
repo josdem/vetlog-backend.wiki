@@ -1,23 +1,8 @@
-### To Run
+### To execute using curl
 
-Run this project with this Gradle command:
-
-```bash
-./gradlew bootRun
-```
-
-#### To run tests
+#### Store pets in memory
 
 ```bash
-./gradlew test
+curl -H "Content-Type: application/json" -X POST -d '{"petsIds": [1,2]}' 'http://localhost:8080/geolocation/storePetLocation'
 ```
-
-#### To run a specific test
-
-```bash
-./gradlew test --tests ${testName}
-```
-
-where:
-- `${testName}` is test name you want to run
 
