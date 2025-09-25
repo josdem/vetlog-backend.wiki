@@ -17,3 +17,9 @@ curl -H "Content-Type: application/json" -H "token: userToken" -X POST -d '{"pet
 ```bash
 curl -H "Content-Type: application/json" -H "token: userToken" -X DELETE 'http://localhost:8084/geolocation/removeAll'
 ```
+
+#### Remove some pet's location based on its ids
+
+```bash
+curl -H "Content-Type: application/json" -H "token: userToken" -X DELETE -d '{"petsIds": [2]}' 'http://localhost:8084/geolocation/storeLocation'
+```
