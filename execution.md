@@ -15,7 +15,7 @@ curl -H "Content-Type: application/json" -H "token: userToken" -X POST -d '{"pet
 #### Gets pet's location
 
 ```bash
-curl -H "Content-Type: application/json" -H "token: userToken" -X POST 'http://localhost:8084/geolocation/storeLocation/1'
+curl -H "Content-Type: application/json" -H "token: userToken" -X GET 'http://localhost:8084/geolocation/storeLocation/1'
 ```
 
 #### Remove all pet's location
